@@ -1,0 +1,42 @@
+{
+	"schemaVersion": 1,
+	"id": "clancymod",
+	"version": "${version}",
+	"name": "clancymod",
+	"description": "Collection of awesome client mods",
+	"authors": [
+		"Clancy Sanchez"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/jtenorio-dev/clancymod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/clancymod/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.clancymod.Clancymod"
+		],
+		"client": [
+			"com.clancymod.ClancyModClient"
+		]
+	},
+	"mixins": [
+		"clancymod.mixins.json",
+		{
+			"config": "clancymod.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.16.14",
+		"minecraft": "~1.20.1",
+		"java": ">=17",
+		"fabric-api": "*",
+		"midnightlib": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
