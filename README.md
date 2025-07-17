@@ -45,8 +45,6 @@
     - [🅿️ Prerequisites](#-prerequisites)
     - [🌀 Installation](#-installation)
     - [🔹 Usage](#-usage)
-    - [❄ ️ Testing](#-testing)
-- [🧊 Roadmap](#-roadmap)
 - [⚪ Contributing](#-contributing)
 - [⬜ License](#-license)
 - [✨ Acknowledgments](#-acknowledgments)
@@ -57,13 +55,22 @@
 
 ## 🌊 Overview
 
-
+<b>ClancyMod</b> is a minecraft client mod built using fabric, it contains utilities like auto-eating, auto-totem, it also gives the player the ability to fly, and an x-ray vision for important blocks to highlight for faster mining experience. This mod ehances gameplay with automation.
 
 ---
 
 ## 💦 Features
 
-<code>❯ REPLACE-ME</code>
+- X-ray
+- Fly
+- Auto Eat
+- Auto Totem
+- Auto Fish
+- Gravity (No fall damage.)
+- Night Vision (Gives player an infinite night vision status effect.)
+- Fire Resistance
+- Water Breathing
+- and many more for future updates.
 
 ---
 
@@ -105,19 +112,19 @@
 			</thead>
 				<tr style='border-bottom: 1px solid #eee;'>
 					<td style='padding: 8px;'><b><a href='https://github.com/jtenorio-dev/clancymod/blob/master/settings.gradle'>settings.gradle</a></b></td>
-					<td style='padding: 8px;'>Code>❯ REPLACE-ME</code></td>
+					<td style='padding: 8px;'>❯ Gradle Settings</code></td>
 				</tr>
 				<tr style='border-bottom: 1px solid #eee;'>
 					<td style='padding: 8px;'><b><a href='https://github.com/jtenorio-dev/clancymod/blob/master/build.gradle'>build.gradle</a></b></td>
-					<td style='padding: 8px;'>Code>❯ REPLACE-ME</code></td>
+					<td style='padding: 8px;'>❯ Build script</code></td>
 				</tr>
 				<tr style='border-bottom: 1px solid #eee;'>
 					<td style='padding: 8px;'><b><a href='https://github.com/jtenorio-dev/clancymod/blob/master/gradlew.bat'>gradlew.bat</a></b></td>
-					<td style='padding: 8px;'>Code>❯ REPLACE-ME</code></td>
+					<td style='padding: 8px;'>❯ Gradle wrapper scripts</code></td>
 				</tr>
 				<tr style='border-bottom: 1px solid #eee;'>
 					<td style='padding: 8px;'><b><a href='https://github.com/jtenorio-dev/clancymod/blob/master/LICENSE'>LICENSE</a></b></td>
-					<td style='padding: 8px;'>Code>❯ REPLACE-ME</code></td>
+					<td style='padding: 8px;'>❯ License</code></td>
 				</tr>
 			</table>
 		</blockquote>
@@ -537,12 +544,6 @@ Build clancymod from the source and intsall dependencies:
 
 3. **Install the dependencies:**
 
-<!-- SHIELDS BADGE CURRENTLY DISABLED -->
-	<!-- [![gradle][gradle-shield]][gradle-link] -->
-	<!-- REFERENCE LINKS -->
-	<!-- [gradle-shield]: https://img.shields.io/badge/Gradle-02303A.svg?style={badge_style}&logo=gradle&logoColor=white -->
-	<!-- [gradle-link]: https://gradle.org/ -->
-
 	**Using [gradle](https://gradle.org/):**
 
 	```sh
@@ -555,25 +556,8 @@ Run the project with:
 
 **Using [gradle](https://gradle.org/):**
 ```sh
-gradle run
+gradle runClient
 ```
-
-### ❄️ Testing
-
-Clancymod uses the {__test_framework__} test framework. Run the test suite with:
-
-**Using [gradle](https://gradle.org/):**
-```sh
-gradle test
-```
-
----
-
-## 🧊 Roadmap
-
-- [X] **`Task 1`**: <strike>Implement feature one.</strike>
-- [ ] **`Task 2`**: Implement feature two.
-- [ ] **`Task 3`**: Implement feature three.
 
 ---
 
