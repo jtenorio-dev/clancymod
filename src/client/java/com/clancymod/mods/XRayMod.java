@@ -1,9 +1,13 @@
 package com.clancymod.mods;
 
 import java.util.Arrays;
+import java.util.Collections;
 import java.util.HashSet;
 import java.util.List;
 import java.util.Set;
+import java.util.stream.Collectors;
+import java.util.ArrayList;
+
 import org.joml.Matrix4f;
 import com.clancymod.gui.ClancyModMenu;
 import com.clancymod.utils.ClancyModUtil;
@@ -13,6 +17,7 @@ import net.minecraft.block.Block;
 import net.minecraft.block.Blocks;
 import net.minecraft.client.MinecraftClient;
 import net.minecraft.client.render.BufferBuilder;
+import net.minecraft.client.render.BufferRenderer;
 import net.minecraft.client.render.Camera;
 import net.minecraft.client.render.GameRenderer;
 import net.minecraft.client.render.Tessellator;
@@ -20,13 +25,16 @@ import net.minecraft.client.render.VertexFormat;
 import net.minecraft.client.render.VertexFormats;
 import net.minecraft.client.render.WorldRenderer;
 import net.minecraft.client.util.math.MatrixStack;
+import net.minecraft.entity.Entity;
+import net.minecraft.registry.Registries;
 import net.minecraft.util.math.BlockPos;
 import net.minecraft.util.math.Box;
 import net.minecraft.util.math.Vec3d;
+import net.minecraft.util.Identifier;
 
 public class XRayMod
 {
-    private static final List<Block> TARGET_BLOCKS = Arrays.asList(
+    private static List<Block> TARGET_BLOCKS = Arrays.asList(
             Blocks.DIAMOND_ORE, Blocks.DEEPSLATE_DIAMOND_ORE,
             Blocks.GOLD_ORE, Blocks.DEEPSLATE_GOLD_ORE,
             Blocks.IRON_ORE, Blocks.DEEPSLATE_IRON_ORE,
@@ -39,6 +47,7 @@ public class XRayMod
     public static Set<BlockPos> targetPos = new HashSet<>();
     
     public static void render(WorldRenderContext context) {
+    	
         MinecraftClient client = ClancyModUtil.INSTANCE.MC;
         if (client.world == null || client.player == null || !ClancyModMenu.xray) {
             RenderSystem.enableCull();
@@ -73,12 +82,12 @@ public class XRayMod
         RenderSystem.disableDepthTest();
         RenderSystem.disableCull();
         RenderSystem.setShader(GameRenderer::getPositionColorProgram);
-        RenderSystem.lineWidth(2.0f);
+        RenderSystem.lineWidth(3.0f);
         
         Vec3d camPos = camera.getPos();
         float alpha = 0.7f;
         for(BlockPos blockPos: targetPos) {
-        	Box box = new Box(blockPos).expand(0.02);
+        	Box box = new Box(blockPos).expand(0.01);
         	float[] color = getBlockColor(client.world.getBlockState(blockPos).getBlock());
         	 buffer.begin(VertexFormat.DrawMode.DEBUG_LINE_STRIP, VertexFormats.POSITION_COLOR);
         	WorldRenderer.drawBox(matrixStack, buffer, box.offset(-camPos.x, -camPos.y, -camPos.z), color[0], color[1], color[2], alpha);

@@ -8,6 +8,7 @@
 	"clancymod.midnightconfig.recast_rod_ticks.tooltip": "How many game ticks should the rod be recast",
 	"clancymod.midnightconfig.scan_radius": "Scan Radius",
 	"clancymod.midnightconfig.scan_radius.tooptip": "The radius that should be scanned for xray.",
+	"clancymod.midnightconfig.scan_distance":"Entity Scan Distance",
 	
 	// Mod Menu Texts
 	"clancymod.midnightconfig.category.mods": "Mod Menu",
@@ -24,5 +25,6 @@
 	"clancymod.midnightconfig.fall_damage.tooltip":"No damage when the player falls.",
 	"clancymod.midnightconfig.fire_resistance":"Fire Resistance",
 	"clancymod.midnightconfig.night_vision":"Night Vision",
-	"clancymod.midnightconfig.water_breathing":"Water Breathing"
+	"clancymod.midnightconfig.water_breathing":"Water Breathing",
+	"clancymod.midnightconfig.entity_tracer":"Entity Tracer"
 }
