@@ -7,13 +7,14 @@ import com.clancymod.events.SavedChangesListener;
 import com.clancymod.events.UpdateListener;
 import com.clancymod.gui.ClancyModMenu;
 import com.clancymod.mods.FlyMod;
+import com.clancymod.mods.XRayMod;
 import com.clancymod.network.PacketSender;
 
 import eu.midnightdust.lib.config.MidnightConfig;
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents;
 import net.fabricmc.fabric.api.client.keybinding.v1.KeyBindingHelper;
+import net.fabricmc.fabric.api.client.rendering.v1.WorldRenderEvents;
 import net.minecraft.client.MinecraftClient;
-import net.minecraft.client.network.ClientPlayerEntity;
 import net.minecraft.client.option.KeyBinding;
 import net.minecraft.client.util.InputUtil;
 import net.minecraft.entity.effect.StatusEffect;
@@ -35,6 +36,7 @@ public enum ClancyModUtil {
 		MODLIST = new ModList();
 		MOD_KEY = KeyBindingHelper.registerKeyBinding(new KeyBinding("Open Mods", InputUtil.Type.KEYSYM, InputUtil.GLFW_KEY_RIGHT_SHIFT, "Clancy Mods"));
 		ClientTickEvents.END_CLIENT_TICK.register(FlyMod::flyMod);
+		WorldRenderEvents.AFTER_ENTITIES.register(XRayMod::render);
 		ClientTickEvents.END_CLIENT_TICK.register(client -> {
 			if (MOD_KEY.wasPressed()) {
 				client.setScreen(MidnightConfig.getScreen(MC.currentScreen, MOD_ID));

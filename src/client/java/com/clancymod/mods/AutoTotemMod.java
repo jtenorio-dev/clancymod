@@ -3,7 +3,6 @@ package com.clancymod.mods;
 import com.clancymod.events.UpdateListener;
 import com.clancymod.utils.ClancyModUtil;
 import com.clancymod.utils.Mod;
-
 import net.minecraft.entity.player.PlayerEntity;
 import net.minecraft.item.ItemStack;
 import net.minecraft.item.Items;
@@ -21,14 +20,16 @@ public class AutoTotemMod extends Mod
 		PlayerEntity playerEntity = ClancyModUtil.INSTANCE.MC.player;
 		if(playerEntity == null) return;
 		
+		ItemStack offHandItem = playerEntity.getStackInHand(Hand.OFF_HAND);
+		
 		for(int i = 0; i < playerEntity.getInventory().size(); i++) {
 			ItemStack stack = playerEntity.getInventory().getStack(i);
 			if(stack.getItem() == Items.TOTEM_OF_UNDYING) {
-				ItemStack firstSlot = playerEntity.getInventory().getStack(0);
-				playerEntity.getInventory().setStack(i, firstSlot);
-				playerEntity.getInventory().setStack(0, stack);
-				
+				if(offHandItem != null) {
+					playerEntity.getInventory().setStack(i, offHandItem);
+				}
 				playerEntity.setStackInHand(Hand.OFF_HAND, stack);
+				break;
 			}
 		}
 		ClancyModUtil.INSTANCE.getEventManager().remove(UpdateListener.class, this);

@@ -7,9 +7,11 @@ import java.util.List;
 import com.clancymod.event.EventManager;
 import com.clancymod.events.UpdateListener;
 import com.clancymod.gui.ClancyModMenu;
+import com.clancymod.mods.AutoEatMod;
 import com.clancymod.mods.AutoFishMod;
+import com.clancymod.mods.AutoTotemMod;
 import com.clancymod.mods.FireResistanceEffectMod;
-import com.clancymod.mods.FlyMod;
+//import com.clancymod.mods.FlyMod;
 import com.clancymod.mods.GravityMod;
 import com.clancymod.mods.NightVisionEffectMod;
 import com.clancymod.mods.WaterBreathingEffectMod;
@@ -28,6 +30,8 @@ public class ModList
 	public final FireResistanceEffectMod fire_resistance = new FireResistanceEffectMod();
 	public final WaterBreathingEffectMod water_breathing = new WaterBreathingEffectMod();
 	public final GravityMod fall_damage = new GravityMod();
+	public final AutoEatMod auto_eat = new AutoEatMod();
+	public final AutoTotemMod auto_totem = new AutoTotemMod();
 	
 	public ModList() {
 		try
