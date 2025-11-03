@@ -1,0 +1,34 @@
+{
+	"clancymod.midnightconfig.title": "Clancy Client",
+	// Mod Settings Texts
+	"clancymod.midnightconfig.category.mod_settings": "Mod Settings",
+	"clancymod.midnightconfig.fly_ticks": "Fly Ticks",
+	"clancymod.midnightconfig.fly_ticks.tooltip": "How many ticks before we send a position packet",
+	"clancymod.midnightconfig.recast_rod_ticks": "Recast Fishing Bobber",
+	"clancymod.midnightconfig.recast_rod_ticks.tooltip": "How many game ticks should the rod be recast",
+	"clancymod.midnightconfig.scan_radius": "Scan Radius",
+	"clancymod.midnightconfig.scan_radius.tooptip": "The radius that should be scanned for xray.",
+	"clancymod.midnightconfig.scan_distance":"Entity Scan Distance",
+	
+	// Mod Menu Texts
+	"clancymod.midnightconfig.category.mods": "Mod Menu",
+	"clancymod.midnightconfig.fly":"Fly Hack",
+	"clancymod.midnightconfig.fly.tooltip":"Enable fly mode in survival.",
+	"clancymod.midnightconfig.auto_fish":"Auto Fish",
+	"clancymod.midnightconfig.xray":"XRay",
+	"clancymod.midnightconfig.xray.tooltip":"See through blocks and highlights\nthe important blocks.",
+	"clancymod.midnightconfig.auto_totem":"Auto Totem",
+	"clancymod.midnightconfig.auto_totem.tooltip":"Auto use totem when player dies.",
+	"clancymod.midnightconfig.auto_eat":"Auto Eat",
+	"clancymod.midnightconfig.auto_eat.tooltip":"Auto eats food when starving.",
+	"clancymod.midnightconfig.fall_damage":"Gravity Hack",
+	"clancymod.midnightconfig.fall_damage.tooltip":"No damage when the player falls.",
+	"clancymod.midnightconfig.fire_resistance":"Fire Resistance",
+	"clancymod.midnightconfig.night_vision":"Night Vision",
+	"clancymod.midnightconfig.water_breathing":"Water Breathing",
+	"clancymod.midnightconfig.entity_tracer":"Entity Tracer",
+	
+	// XRay Blocks Category
+	"clancymod.midnightconfig.category.xray_blocks": "XRay Blocks"
+	
+}
